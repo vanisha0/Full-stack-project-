@@ -1,0 +1,168 @@
+.assignment-grade-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.grade-card {
+  padding: 32px;
+}
+
+.grade-header {
+  margin-bottom: 32px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #6b7280;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.back-link:hover {
+  color: #3b82f6;
+}
+
+.grade-header h1 {
+  margin: 0 0 12px;
+  font-size: 28px;
+  color: #111827;
+}
+
+.assignment-description {
+  margin: 0 0 16px;
+  color: #6b7280;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.assignment-stats {
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.no-submissions {
+  text-align: center;
+  padding: 40px;
+  color: #6b7280;
+}
+
+.submissions-list h3 {
+  margin: 0 0 16px;
+  font-size: 18px;
+  color: #111827;
+}
+
+.submission-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.submission-item.selected {
+  border-color: #3b82f6;
+}
+
+.submission-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.submission-header:hover {
+  background-color: #f9fafb;
+}
+
+.submission-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.submission-number {
+  width: 32px;
+  height: 32px;
+  background-color: #e5e7eb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.submission-details h4 {
+  margin: 0;
+  font-size: 15px;
+  color: #111827;
+}
+
+.submission-date {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.graded-badge {
+  background-color: #ecfdf5;
+  color: #059669;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.pending-badge {
+  background-color: #fffbeb;
+  color: #d97706;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.grading-form {
+  padding: 20px;
+  background-color: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+}
+
+.submission-content {
+  margin-bottom: 20px;
+}
+
+.submission-content h5 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.submission-content p {
+  margin: 0;
+  padding: 12px;
+  background-color: white;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #6b7280;
+  white-space: pre-wrap;
+}
+
+.grade-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.grading-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
